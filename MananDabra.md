@@ -23,7 +23,7 @@
 ```bash
 > Connect with me:
 > linkedin   -> /in/manandabra
-> email      -> your-email@example.com
+> email      -> manandabra@gmail.com
 > github     -> /MananDabra
 ```
 
